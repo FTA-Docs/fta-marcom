@@ -114,8 +114,8 @@
       },
       {
         "name": "Ongoing Plans & Support",
-        "price": "$15",
-        "period": "/month",
+        "price": "$15/month",
+        "period": "",
         "image": "/solution/always-be-supported-dark-frame.png",
         "description": "Keep the momentum going. For the cost of a streaming subscription, you can continue to work towards and maintain optimal digital health as your child and the technologies that surround them continue to evolve.",
         "cta": {

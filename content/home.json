@@ -101,8 +101,8 @@
     "plans": [
       {
         "name": "Initial 8-Week Plan",
-        "price": "FREE",
-        "period": "to test",
+        "price": "FREE TO TEST",
+        "period": "",
         "image": "/solution/plan-for-you-and-your-child-dark-frame.png",
         "linkPhrase": "eight structured weeks",
         "description": "A personalized, living plan built around your child's habits and your digital wellness goals — delivered in eight structured weeks with AI coaching and expert human support every step of the way.",

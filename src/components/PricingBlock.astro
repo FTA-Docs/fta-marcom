@@ -39,7 +39,7 @@ const { plans, valueHighlights, subheading } = pricing;
           <div class="plan-card__header">
             <span class="plan-card__eyebrow">
               <span class="plan-card__price-amount">{plan.price}</span>
-              <span class="plan-card__period">{plan.period}</span>
+              {plan.period && <span class="plan-card__period">{plan.period}</span>}
             </span>
             <h3 class="plan-card__name">{plan.name}</h3>
           </div>
